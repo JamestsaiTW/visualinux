@@ -12,7 +12,7 @@
     "@dagrejs/dagre": "^1.1.4",
     "@fontsource/inconsolata": "^5.1.0",
     "@xyflow/react": "^12.3.0",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "html-to-image": "^1.11.11",
     "lokijs": "^1.5.12",
     "mitt": "^3.0.1",
